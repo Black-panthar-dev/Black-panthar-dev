@@ -1,0 +1,38 @@
+# Hi, I'm Ali Azfar 👋
+
+AI & Full-Stack Engineer at **Aswad Labs**.
+
+I build practical, production-focused products including AI automation systems, RAG applications, SaaS platforms, marketplaces, and mobile-first web apps.
+
+## What I Build
+
+- AI chatbots, RAG pipelines, and knowledge-base assistants
+- Lead generation and outreach automation
+- SaaS platforms and admin dashboards
+- Marketplace platforms for rentals, sales, and services
+- React, Next.js, FastAPI, Node.js, Flutter, PostgreSQL, and AWS systems
+
+## Featured Projects
+
+### AI Lead Generation System
+Python/FastAPI application for lead discovery, personalized email generation, and SMTP outreach workflows.
+
+### AI Meal & Macro Tracker
+Mobile-first meal tracking application with AI image analysis, calorie estimates, macros, hydration tracking, and local-first storage.
+
+### Kuwait Equipment Marketplace MVP
+Marketplace concept for buying, selling, and renting heavy equipment, including authentication, rental pricing, listings, and booking logic.
+
+## Tech Stack
+
+**Frontend:** React, Next.js, JavaScript, Tailwind CSS  
+**Backend:** FastAPI, Node.js, NestJS  
+**AI:** OpenAI, RAG, LangChain, Vector Databases  
+**Mobile:** Flutter, React Native  
+**Database & Cloud:** PostgreSQL, Supabase, AWS, Docker  
+
+## Contact
+
+- Website: https://aswadlabs.com
+- LinkedIn: Add your LinkedIn link here
+- Email: info@aswadlabs.com
